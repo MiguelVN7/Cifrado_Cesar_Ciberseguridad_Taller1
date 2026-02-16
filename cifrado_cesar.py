@@ -1,4 +1,4 @@
-# A es 65 y Z es 90, por lo que, 90 - 65 = 25 letras
+# A es 65 y Z es 90, por lo que, 90 - 65 = 26 letras
 
 def cifrar(palabra, clave):
     clave = clave % 26
